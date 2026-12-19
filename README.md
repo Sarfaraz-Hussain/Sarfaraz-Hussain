@@ -6,9 +6,9 @@
 
 <p align="left"> <a href="https://twitter.com/iamsarfaraz9" target="blank"><img src="https://img.shields.io/twitter/follow/iamsarfaraz9?logo=twitter&style=for-the-badge" alt="iamsarfaraz9" /></a> </p>
 
-- 🌱 I’m currently learning **Linux, DSA, System Design, Java Microservices, Networking, AWS**
+- 🌱 I’m currently learning **Microservices, Kafka, Docker, Kubernetes**
 
-- 💬 Ask me about **DSA, JAVA, C/C++, Spring boot, Microservices, JPA, Hibernate, Git, Apache Maven, SQL, Linux**
+- 💬 Ask me about **JAVA, Spring boot, Spring Boot MVC, RESTFul APIs, Hibernate, Spring Boot Data JPA, Spring Boot dev tools, Spring Security, Junit, Mockito, Spring AI, Spring AOP, Redish Cache**
 
 - 📫 How to reach me **call2me786@gmail.com**
 
