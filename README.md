@@ -4,7 +4,7 @@
 <img align = "right" alt = "coding" width="400" src="https://github.com/Sarfaraz-Hussain/Sarfaraz-Hussain/blob/master/357802203_269942692502948_1118871429472066371_n.jpg">
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=sarfaraz-hussain&label=Profile%20views&color=0e75b6&style=flat" alt="sarfaraz-hussain" /> </p>
 
-<p align="left"> <a href="https://linkedin.com/in/sarfaraz-hussain-61b993192" target="blank"><img src="https://img.shields.io/twitter/follow/iamsarfaraz9?logo=twitter&style=for-the-badge" alt="Linkedin" /></a> </p>
+<p align="left"> <a href="https://linkedin.com/in/sarfaraz-hussain-61b993192" target="blank"></a> </p>
 
 - 🌱 I’m currently learning **Microservices, Kafka, Docker, Kubernetes**
 
